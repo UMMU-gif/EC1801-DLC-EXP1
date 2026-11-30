@@ -1,4 +1,4 @@
-<img width="1600" height="900" alt="DLCD 1 " src="https://github.com/user-attachments/assets/7fc63671-bbf5-4fcd-8e3b-af71fe92608b" /># EC1801-DLC-EXP1
+
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
 ## Aim
